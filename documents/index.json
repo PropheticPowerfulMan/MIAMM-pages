@@ -2,63 +2,63 @@
   {
     "title": "Présentation du projet institutionnel",
     "file": "01-projet-institutionnel.pdf",
-    "version": "0.1.0",
+    "version": "0.3.0",
     "date": "2026-11-30",
     "status": "Projet / démonstration"
   },
   {
     "title": "Architecture technique",
     "file": "02-architecture-technique.pdf",
-    "version": "0.1.0",
+    "version": "0.3.0",
     "date": "2026-11-30",
     "status": "Projet / démonstration"
   },
   {
     "title": "Guide administrateur",
     "file": "03-guide-administrateur.pdf",
-    "version": "0.1.0",
+    "version": "0.3.0",
     "date": "2026-11-30",
     "status": "Projet / démonstration"
   },
   {
     "title": "Guide formateur",
     "file": "04-guide-formateur.pdf",
-    "version": "0.1.0",
+    "version": "0.3.0",
     "date": "2026-11-30",
     "status": "Projet / démonstration"
   },
   {
     "title": "Guide étudiant",
     "file": "05-guide-etudiant.pdf",
-    "version": "0.1.0",
+    "version": "0.3.0",
     "date": "2026-11-30",
     "status": "Projet / démonstration"
   },
   {
     "title": "Cybersécurité et confidentialité",
     "file": "06-cybersecurite-confidentialite.pdf",
-    "version": "0.1.0",
+    "version": "0.3.0",
     "date": "2026-11-30",
     "status": "Projet / démonstration"
   },
   {
     "title": "Cadre académique et pédagogique",
     "file": "07-cadre-academique.pdf",
-    "version": "0.1.0",
+    "version": "0.3.0",
     "date": "2026-11-30",
     "status": "Projet / démonstration"
   },
   {
     "title": "Charte graphique et identité visuelle",
     "file": "08-charte-graphique.pdf",
-    "version": "0.1.0",
+    "version": "0.3.0",
     "date": "2026-11-30",
     "status": "Projet / démonstration"
   },
   {
     "title": "Déploiement et maintenance",
     "file": "09-deploiement-maintenance.pdf",
-    "version": "0.1.0",
+    "version": "0.3.0",
     "date": "2026-11-30",
     "status": "Projet / démonstration"
   }

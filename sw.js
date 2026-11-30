@@ -1,15 +1,15 @@
 // Build replaces these placeholders with an immutable public-resource allowlist.
-const VERSION = "737455aa96dfda3f";
-const PRECACHE_FILES = ["assets/Academic-DvlHoEFv.js","assets/Account-DEHKlIWc.js","assets/Admissions-C-yVtGxI.js","assets/Certificates-tmXKhMiN.js","assets/Community-B7-GYsQv.js","assets/Courses-3mUG1fPI.js","assets/Dashboard-DJOVFVem.js","assets/Documentation-BSS_6aKF.js","assets/MemberDashboard-BbpTjmXS.js","assets/MemberDashboard-MqRTHz1F.css","assets/MusicLab-D9ODeky3.css","assets/MusicLab-DiETil3R.js","assets/Operations-CplTmJ4Z.js","assets/Passport-BQCMubMp.js","assets/Settings-BvHGe3vI.js","assets/calendar-days-CJoBQqs7.js","assets/clock-3-4s8VfaWk.js","assets/index-CAzsnBP-.css","assets/index-Cl4j6lps.js","assets/play-CeIpGkpd.js","assets/plus-BRmXesWT.js","branding/emblem.svg","branding/monogram.svg","icons/apple-touch-icon.png","icons/favicon-32.png","icons/favicon.svg","icons/icon-192.png","icons/icon-512.png","icons/maskable-192.png","icons/maskable-512.png","images/academy-art.svg","index.html","manifest.webmanifest","offline.html"];
+const VERSION = "2bd0e390098380c0";
+const PRECACHE_FILES = ["assets/Academic-XC-Zx56w.js","assets/Account-8kecxi9W.js","assets/Admissions-BWZDeCO_.js","assets/Certificates-OuTCa3XC.js","assets/Community-Cyv7ovfs.js","assets/Courses-C88EWKsN.js","assets/Dashboard-C_BmqpGU.js","assets/Documentation-CXb0rko3.js","assets/MemberDashboard-CnSsOdsz.js","assets/MemberDashboard-MqRTHz1F.css","assets/MusicLab-BF__xWmM.js","assets/MusicLab-D9ODeky3.css","assets/Operations-BvZMKgEH.js","assets/Passport-D4_eNWa7.js","assets/Settings-DtmSwb_M.js","assets/calendar-days-Bl97rCwg.js","assets/clock-3-Dp-gCPor.js","assets/index-C4ujVpGR.css","assets/index-mPv344jG.js","assets/play-Udh4O4y4.js","assets/plus-Dwu0BGDZ.js","boot-official-v1.css","branding/official-logo.webp","icons/apple-touch-icon.png","icons/favicon-32.png","icons/favicon.svg","icons/icon-192.png","icons/icon-512.png","icons/maskable-192.png","icons/maskable-512.png","icons/official-apple-touch-icon.png","icons/official-favicon-32.png","icons/official-favicon.svg","icons/official-icon-192.png","icons/official-icon-512.png","icons/official-maskable-192.png","icons/official-maskable-512.png","index.html","manifest.webmanifest","offline.html"];
 const ROOT = new URL('./', self.location.href);
 const CACHE_PREFIX = 'miamm-shell-' + encodeURIComponent(ROOT.pathname) + '-';
 const CACHE = CACHE_PREFIX + VERSION;
-const FILES = Array.isArray(PRECACHE_FILES) ? PRECACHE_FILES : ['offline.html','icons/icon-192.png','icons/icon-512.png','branding/emblem.svg'];
+const FILES = Array.isArray(PRECACHE_FILES) ? PRECACHE_FILES : ['offline.html','icons/official-icon-192.png','icons/official-icon-512.png','branding/official-logo.webp'];
 const PUBLIC_URLS = new Set(FILES.map(path => new URL(path, ROOT).href));
 const INDEX = new URL('index.html', ROOT).href;
 const OFFLINE = new URL('offline.html', ROOT).href;
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll([...PUBLIC_URLS])));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll([...PUBLIC_URLS].map(url => new Request(url, { cache: 'reload' })))));
 });
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => (key.startsWith(CACHE_PREFIX) && key !== CACHE) || key === 'miamm-public-v1').map(key => caches.delete(key)))).then(() => self.clients.claim()));

@@ -1,0 +1,16 @@
+{
+  "source": "Official logo supplied by user",
+  "original_file": "official-logo-original.png",
+  "sha256": "f462c58dd23da7a550035c2f759a6f0de794fe677dfeb569a7d87322ff984726",
+  "width": 1312,
+  "height": 1199,
+  "opaque": true,
+  "native_vector": false,
+  "svg_files": "Raster artwork embedded in SVG compatibility containers; no vector recreation.",
+  "retired_treatments": [
+    "transparent",
+    "monochrome",
+    "white"
+  ],
+  "generated": "2026-11-30"
+}

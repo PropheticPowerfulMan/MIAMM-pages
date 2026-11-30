@@ -1,0 +1,95 @@
+{
+  "included_files": [
+    "branding/official-logo-original.png",
+    "branding/official-logo.png",
+    "branding/official-logo.webp",
+    "branding/emblem.svg",
+    "branding/asset-origin.json",
+    "branding/brand-preview.svg",
+    "branding/certificate-template.pdf",
+    "branding/certificate-template.svg",
+    "branding/diploma-template.pdf",
+    "branding/diploma-template.svg",
+    "branding/letterhead-template.pdf",
+    "branding/letterhead-template.svg",
+    "branding/logo-horizontal-dark.svg",
+    "branding/logo-horizontal.svg",
+    "branding/presentation-template.pdf",
+    "branding/presentation-template.svg",
+    "branding/README.txt",
+    "branding/social-banner.pdf",
+    "branding/student-card-template.pdf",
+    "branding/student-card-template.svg",
+    "icons/apple-touch-icon.png",
+    "icons/favicon-32.png",
+    "icons/favicon.svg",
+    "icons/icon-192.png",
+    "icons/icon-512.png",
+    "icons/maskable-192.png",
+    "icons/maskable-512.png"
+  ],
+  "identical_aliases": {
+    "branding/academic-seal.svg": "branding/emblem.svg",
+    "branding/emblem.png": "branding/official-logo.png",
+    "branding/logo-primary.svg": "branding/emblem.svg",
+    "branding/logo-secondary.svg": "branding/emblem.svg",
+    "branding/monogram.svg": "branding/emblem.svg",
+    "branding/social-avatar.svg": "branding/emblem.svg",
+    "branding/social-banner.svg": "branding/presentation-template.svg",
+    "icons/official-apple-touch-icon.png": "icons/apple-touch-icon.png",
+    "icons/official-favicon-32.png": "icons/favicon-32.png",
+    "icons/official-favicon.svg": "icons/favicon.svg",
+    "icons/official-icon-192.png": "icons/icon-192.png",
+    "icons/official-icon-512.png": "icons/icon-512.png",
+    "icons/official-maskable-192.png": "icons/maskable-192.png",
+    "icons/official-maskable-512.png": "icons/maskable-512.png"
+  },
+  "supplementary_png_exports": {
+    "branding/academic-seal.png": {
+      "master": "branding/official-logo.png",
+      "svg": "branding/academic-seal.svg",
+      "note": "Supplementary PNG export omitted to keep pack small; it remains a separate public file and is reproducible with generate-branding.py."
+    },
+    "branding/brand-preview.png": {
+      "master": "branding/official-logo.png",
+      "svg": "branding/brand-preview.svg",
+      "note": "Supplementary PNG export omitted to keep pack small; it remains a separate public file and is reproducible with generate-branding.py."
+    },
+    "branding/logo-horizontal-dark.png": {
+      "master": "branding/official-logo.png",
+      "svg": "branding/logo-horizontal-dark.svg",
+      "note": "Supplementary PNG export omitted to keep pack small; it remains a separate public file and is reproducible with generate-branding.py."
+    },
+    "branding/logo-horizontal.png": {
+      "master": "branding/official-logo.png",
+      "svg": "branding/logo-horizontal.svg",
+      "note": "Supplementary PNG export omitted to keep pack small; it remains a separate public file and is reproducible with generate-branding.py."
+    },
+    "branding/logo-primary.png": {
+      "master": "branding/official-logo.png",
+      "svg": "branding/logo-primary.svg",
+      "note": "Supplementary PNG export omitted to keep pack small; it remains a separate public file and is reproducible with generate-branding.py."
+    },
+    "branding/logo-secondary.png": {
+      "master": "branding/official-logo.png",
+      "svg": "branding/logo-secondary.svg",
+      "note": "Supplementary PNG export omitted to keep pack small; it remains a separate public file and is reproducible with generate-branding.py."
+    },
+    "branding/monogram.png": {
+      "master": "branding/official-logo.png",
+      "svg": "branding/monogram.svg",
+      "note": "Supplementary PNG export omitted to keep pack small; it remains a separate public file and is reproducible with generate-branding.py."
+    },
+    "branding/social-avatar.png": {
+      "master": "branding/official-logo.png",
+      "svg": "branding/social-avatar.svg",
+      "note": "Supplementary PNG export omitted to keep pack small; it remains a separate public file and is reproducible with generate-branding.py."
+    },
+    "branding/social-banner.png": {
+      "master": "branding/official-logo.png",
+      "svg": "branding/social-banner.svg",
+      "note": "Supplementary PNG export omitted to keep pack small; it remains a separate public file and is reproducible with generate-branding.py."
+    }
+  },
+  "note": "Native original/master PNGs, WebP, SVG/PDF templates and icons included. Supplementary PNG previews remain separate downloads. Identical aliases resolve to their included canonical file."
+}
