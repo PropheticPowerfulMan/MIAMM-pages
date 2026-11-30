@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="540" viewBox="0 0 856 540"><rect width="856" height="540" rx="28" fill="#081323"/><g transform="translate(35 30) scale(.55)"><g fill="none" stroke="#C9A34E" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M128 14 220 48v78c0 53-35 88-92 115-57-27-92-62-92-115V48Z" stroke-width="3"/>
+  <path d="M128 25 210 55v70c0 47-31 79-82 104-51-25-82-57-82-104V55Z" stroke-width="1" opacity=".55"/>
+  <path d="M77 74c4 55 8 92 51 92s47-37 51-92M77 74c-17 4-12 27 3 25M179 74c17 4 12 27-3 25M84 71h88M92 154h72" stroke-width="5"/>
+  <path d="M102 76v67M115 76v76M141 76v76M154 76v67" stroke-width="2"/>
+  <path d="M128 48v89M115 60h26" stroke-width="5"/>
+  <path d="M128 184c-17-12-36-15-56-13v27c23-2 41 3 56 15 15-12 33-17 56-15v-27c-20-2-39 1-56 13Zm0 0v29M80 180c15 0 27 3 39 10M176 180c-15 0-27 3-39 10" stroke-width="2.5"/>
+  <path d="m61 117-5 8 5 8m134-16 5 8-5 8" stroke-width="2"/>
+</g></g><text x="215" y="85" fill="#C9A34E" font-family="Georgia" font-size="44" letter-spacing="6">MIAMM</text><text x="218" y="119" fill="#F7F5EF" font-family="Arial" font-size="18">PASSEPORT ACADÉMIQUE</text><rect x="52" y="205" width="170" height="215" rx="12" fill="#1B2C40"/><text x="137" y="320" text-anchor="middle" fill="#F7F5EF" font-family="Arial" font-size="17">PHOTO</text><text x="266" y="235" fill="#F7F5EF" font-family="Georgia" font-size="32">Prénom NOM</text><text x="266" y="282" fill="#C9A34E" font-family="Arial" font-size="19">MIAMM-AAAA-00000</text><text x="266" y="330" fill="#F7F5EF" font-family="Arial" font-size="18">Programme · Niveau · Assemblée</text><text x="52" y="488" fill="#C9A34E" font-family="Arial" font-size="17">SPÉCIMEN · Aucun titre académique valide</text></svg>
